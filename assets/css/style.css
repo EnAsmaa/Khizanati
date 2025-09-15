@@ -1,0 +1,76 @@
+*
+{
+    box-sizing: border-box;
+}
+body
+{
+    overflow-x: hidden;
+}
+.row img
+{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+.col-content
+{
+    min-height: 300px;
+    transition:all 0.5s;
+}
+.col-content:hover
+{
+    transform: translateY(-10px);
+    border-color:rgba(13, 109, 253, 0.678) !important;
+}
+.content:hover
+{
+        border-color:#dc3545 !important;
+}
+header img
+{
+    width: 120px;
+    height: 80px;
+    object-fit: contain;
+}
+#alertBox
+{
+    right: 10px;
+    top: 10px;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+#select,.loveIcon,i
+{
+    cursor: pointer;
+}
+
+.loveProducts h2
+{
+    position: relative;
+}
+.loveProducts h2::after
+{
+    content: "";
+    height: 2px;
+    min-width: 30%;
+    background-color: #dc3545;
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    translate: -50%;
+}
+.width-fit
+{
+    max-width:fit-content;
+}
+.positionedItemsCon
+{
+
+    top: 0px;
+    right: 15px;
+
+}
+#positionedItems .content
+{
+    background-color: gainsboro;
+}
